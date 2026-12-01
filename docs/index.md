@@ -1,8 +1,8 @@
 # INTERSTELLAR · Documentation Hub
 
 > Entry point for all auto-generated docs.
-> Bot running since `2026-07-26` · 127 days uptime · 306 total runs
-> Last updated: `2026-11-30 16:53 UTC`
+> Bot running since `2026-07-26` · 128 days uptime · 307 total runs
+> Last updated: `2026-12-01 04:02 UTC`
 
 ---
 
@@ -28,8 +28,8 @@
 | Total lines of code | 21,634 |
 | Backend modules | 8 |
 | Navigation pages | 27 |
-| Bot uptime | 127 days |
-| All-time runs | 306 |
+| Bot uptime | 128 days |
+| All-time runs | 307 |
 
 ---
 
