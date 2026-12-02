@@ -1,7 +1,7 @@
 # INTERSTELLAR · Code Intelligence
 
 > Deep per-file analysis of every `.py` file in the repository root.
-> Auto-generated · `2026-12-01 04:02 UTC` · 9 files analysed
+> Auto-generated · `2026-12-02 11:55 UTC` · 9 files analysed
 
 ---
 
@@ -783,4 +783,4 @@
 
 ---
 
-*INTERSTELLAR Code Intelligence · run #307 · 2026-12-01 04:02:11 UTC*
+*INTERSTELLAR Code Intelligence · run #308 · 2026-12-02 11:55:27 UTC*
